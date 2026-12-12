@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0B6E4F",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.oseasbasto.lembretelocalizacao",
+      "predictiveBackGestureEnabled": false
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.oseasbasto.lembretelocalizacao",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "location"
+        ]
+      },
+      "supportsTablet": false
+    },
+    "name": "Lembrete por Localização",
+    "orientation": "portrait",
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "isAndroidBackgroundLocationEnabled": true,
+          "isIosBackgroundLocationEnabled": true,
+          "locationAlwaysAndWhenInUsePermission": "O Lembrete por Localização usa sua posição em segundo plano para avisar quando você chegar perto do local cadastrado, mesmo com o app fechado.",
+          "locationWhenInUsePermission": "O Lembrete por Localização usa sua posição para mostrar onde você está no mapa e marcar o local do lembrete."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0B6E4F",
+          "enableRemoteNotifications": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F4F7FA"
+        }
+      ]
+    ],
+    "scheme": "lembretelocalizacao",
+    "slug": "lembrete-localizacao-app",
+    "userInterfaceStyle": "light",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
